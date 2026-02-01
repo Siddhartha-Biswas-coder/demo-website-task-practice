@@ -1,0 +1,53 @@
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body{
+  height: 100%;
+  width: 100%;
+  font-family: 'Pacifico', cursive;
+}
+
+/* Hero Section */
+.hero{
+  height: 100vh;
+  width: 100%;
+  background: url('./car.jpg') center / cover no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Content */
+.hero-content{
+  text-align: center;
+  color: #fff;
+}
+
+/* Heading */
+.hero-content h1{
+  font-size: 4rem;
+  margin-bottom: 1.5rem;
+}
+
+/* CTA Button */
+.cta{
+  padding: 12px 30px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 25px;
+  background-color: #ff6a00;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+.cta:hover{
+  background-color: #ff8c1a;
+  transform: scale(1.08);
+}
